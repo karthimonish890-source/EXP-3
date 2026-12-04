@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:Karthi** | | **Reg. No.:26012370** | |
+| **Name:Karthi M** | | **Reg. No.:26012370** | |
 |---|---|---|---|
 | **Date:02/12/26** | | **Batch / Section:26ODJ153** | |
 
